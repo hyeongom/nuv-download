@@ -15,5 +15,6 @@ fetch('version.json', {cache: 'no-store'}).then(response => {
   });
   const extension = Object.entries(feed.downloads || {}).find(([name]) => name.startsWith('NUV-Browser-Extension-'));
   if (extension && allowed(extension[1])) document.querySelector('[data-extension-download]').href = extension[1];
-  if (!feed.androidNotes && typeof feed.notes === 'string' && feed.notes.trim()) document.querySelector('#latest-pc-notes').textContent = feed.notes;
+  const pcNotes = feed.pcNotes || (!feed.androidNotes ? feed.notes : null);
+  if (typeof pcNotes === 'string' && pcNotes.trim()) document.querySelector('#latest-pc-notes').textContent = pcNotes;
 }).catch(() => { /* Keep the verified download links supplied in the HTML. */ });

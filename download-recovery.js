@@ -15,15 +15,21 @@ async function recover(kind){
   if(feed.channel!=='stable')throw new Error('정식 배포 정보를 확인할 수 없습니다.');
   const names=Object.keys(feed.downloads||{});
   const name=kind==='pc'?'NUV-Windows.zip':names.find(n=>/^NUV-Browser-Extension-\d+\.\d+\.\d+(?:\.\d+)?\.zip$/.test(n));
-  const url=feed.recoveryDownloads?.[name],hash=feed.sha256?.[name];
-  if(typeof url!=='string'||!/^https:\/\/hyeongom\.github\.io\/nuv-download\/recovery\/NUV-(Windows-[\d.]+|Browser-Extension-[\d.]+)\.zip$/.test(url)||!/^[a-f\d]{64}$/i.test(hash||''))throw new Error('공식 파일 검증 정보가 올바르지 않습니다.');
+  const recovery=feed.recoveryDownloads?.[name],hash=feed.sha256?.[name];
+  const urls=Array.isArray(recovery)?recovery:[recovery];
+  const validUrl=url=>typeof url==='string'&&/^https:\/\/hyeongom\.github\.io\/nuv-download\/recovery\/NUV-(Windows-[\d.]+|Browser-Extension-[\d.]+)\.zip(?:\.part[1-9]\d*)?$/.test(url);
+  if(!urls.length||urls.length>8||!urls.every(validUrl)||new Set(urls).size!==urls.length||!/^[a-f\d]{64}$/i.test(hash||''))throw new Error('공식 파일 검증 정보가 올바르지 않습니다.');
   const max=kind==='pc'?200*1024*1024:5*1024*1024;
+  const parts=[];let size=0;
   statusNode.textContent='파일을 다운로드하고 있습니다…';
-  const file=await response(url,null,controller.signal);
-  const expectedSize=Number(file.headers.get('Content-Length'));
-  const reader=file.body.getReader(),parts=[];let size=0;
-  while(true){const {done,value}=await reader.read();if(done)break;size+=value.byteLength;if(size>max){await reader.cancel();throw new Error('파일 크기가 올바르지 않습니다.');}parts.push(value);statusNode.textContent=expectedSize>0?`다운로드 중… ${Math.floor(size*100/expectedSize)}%`:`다운로드 중… ${(size/1048576).toFixed(1)} MB`;}
-  if(expectedSize>0&&size!==expectedSize)throw new Error('파일을 완전히 받지 못했습니다. 다시 시도하세요.');
+  for(const url of urls){
+   const file=await response(url,null,controller.signal);
+   const expectedSize=Number(file.headers.get('Content-Length'));let partSize=0;
+   if(expectedSize>0&&size+expectedSize>max)throw new Error('파일 크기가 올바르지 않습니다.');
+   const reader=file.body.getReader();
+   while(true){const {done,value}=await reader.read();if(done)break;size+=value.byteLength;partSize+=value.byteLength;if(size>max){await reader.cancel();throw new Error('파일 크기가 올바르지 않습니다.');}parts.push(value);statusNode.textContent=`다운로드 중… ${(size/1048576).toFixed(1)} MB`;}
+   if(expectedSize>0&&partSize!==expectedSize)throw new Error('파일을 완전히 받지 못했습니다. 다시 시도하세요.');
+  }
   statusNode.textContent='파일이 공식 배포본과 같은지 검증하고 있습니다…';
   const blob=new Blob(parts,{type:'application/zip'});
   const digest=await crypto.subtle.digest('SHA-256',await blob.arrayBuffer());
