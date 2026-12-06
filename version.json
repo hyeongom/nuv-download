@@ -1,29 +1,29 @@
 {
-  "windows": "1.34.5",
+  "windows": "1.34.6",
   "android": "2.10.7",
   "androidVersionCode": 50,
   "downloads": {
     "NUV-Android.apk": "https://github.com/hyeongom/nuv-download/releases/download/v1.33.3-2.10.7/NUV-Android.apk",
-    "NUV-Windows.zip": "https://github.com/hyeongom/nuv-download/releases/download/v1.34.5-2.10.7/NUV-Windows-1.34.5.zip",
+    "NUV-Windows.zip": "https://github.com/hyeongom/nuv-download/releases/download/v1.34.6-2.10.7/NUV-Windows-1.34.6.zip",
     "NUV-Browser-Extension-0.11.0.zip": "https://github.com/hyeongom/nuv-download/releases/download/v1.31.0-2.9.0/NUV-Browser-Extension-0.11.0.zip"
   },
   "sha256": {
     "NUV-Android.apk": "c663fd8e7c3b1cd2c7107977041568db3f85eaef299057af2c03a2e2886075ed",
-    "NUV-Windows.zip": "bc0649cab5a55e45ec825844602793318b7135ec188f7e9c4872c2bf68e8d43b",
+    "NUV-Windows.zip": "daa6ceaf53d4f1a65eb44e51fd86547e0c5f435b529d6e9697a8bcee9861b351",
     "NUV-Browser-Extension-0.11.0.zip": "49711fcc1288765e7c00c9cd314b1805e616dcb29009c53c8db857c6ff448c9d"
   },
-  "notes": "PC 1.34.5: 달력 표에서 같은 날짜의 기본 행과 추가 행을 같은 배경색으로 묶고, 날짜가 바뀌면 파란색과 초록색 계열을 번갈아 표시합니다. 날짜 칸도 함께 구분되며 누적 합계 칸은 같은 계열의 진한 색으로 표시합니다. 밝은·어두운 테마 모두 지원하고, 행 추가와 금액 수정 후에도 날짜별 색상이 유지됩니다.",
+  "notes": "PC 1.34.6: 표에서 같은 항목의 수량을 모아 합계를 표시합니다. 항목·수량 열을 선택하고 현재 달 또는 전체 기간을 집계할 수 있습니다. 메모장에서 셀을 편집할 수 있는 표(.md) 내보내기를 추가했으며 일반 TXT도 선택할 수 있습니다. 표는 클릭하면 바로 글자를 편집하고 Esc로 방향키 칸 이동, Enter·클릭·글자 입력으로 편집에 복귀합니다. 달력의 연·월 선택 화면과 좌우 이동도 수정했습니다.",
   "channel": "stable",
   "browserExtension": "0.11.0",
   "recoveryDownloads": {
     "NUV-Windows.zip": [
-      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.34.5.zip.part1",
-      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.34.5.zip.part2",
-      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.34.5.zip.part3"
+      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.34.6.zip.part1",
+      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.34.6.zip.part2",
+      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.34.6.zip.part3"
     ],
     "NUV-Browser-Extension-0.11.0.zip": "https://hyeongom.github.io/nuv-download/recovery/NUV-Browser-Extension-0.11.0.zip",
     "NUV-Android.apk": "https://hyeongom.github.io/nuv-download/recovery/NUV-Android-2.10.7.apk"
   },
   "androidNotes": "PC 1.33.3 / Android 2.10.7: 같은 공유기의 PC·휴대폰 연결 복구를 개선했습니다. 정식·테스트 PC 검색을 구분하고 검색 패킷 재시도와 저장 주소 직접 검색을 추가했습니다. PC 연결·검색 처리가 종료되면 자동 복구하고 네트워크 주소를 갱신합니다. 모바일 새로고침은 이전 자동 연결을 정리한 뒤 재검색하며, 일시적인 통신 실패는 재확인합니다. 변경된 연결 주소를 저장하고 앱 복귀 시 연결 확인을 재개합니다. 기존 계정 인증·등록·HTTPS 인증서 확인을 유지하며 별도 중계 서버는 추가하지 않습니다. PC와 휴대폰을 모두 업데이트하세요.",
-  "pcNotes": "PC 1.34.5: 달력 표에서 같은 날짜의 기본 행과 추가 행을 같은 배경색으로 묶고, 날짜가 바뀌면 파란색과 초록색 계열을 번갈아 표시합니다. 날짜 칸도 함께 구분되며 누적 합계 칸은 같은 계열의 진한 색으로 표시합니다. 밝은·어두운 테마 모두 지원하고, 행 추가와 금액 수정 후에도 날짜별 색상이 유지됩니다."
+  "pcNotes": "PC 1.34.6: 표에서 같은 항목의 수량을 모아 합계를 표시합니다. 항목·수량 열을 선택하고 현재 달 또는 전체 기간을 집계할 수 있습니다. 메모장에서 셀을 편집할 수 있는 표(.md) 내보내기를 추가했으며 일반 TXT도 선택할 수 있습니다. 표는 클릭하면 바로 글자를 편집하고 Esc로 방향키 칸 이동, Enter·클릭·글자 입력으로 편집에 복귀합니다. 달력의 연·월 선택 화면과 좌우 이동도 수정했습니다."
 }
