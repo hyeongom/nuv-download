@@ -1,30 +1,30 @@
 {
-  "windows": "1.34.11",
+  "windows": "1.34.12",
   "android": "2.10.7",
   "androidVersionCode": 50,
   "downloads": {
     "NUV-Android.apk": "https://github.com/hyeongom/nuv-download/releases/download/v1.33.3-2.10.7/NUV-Android.apk",
-    "NUV-Windows.zip": "https://github.com/hyeongom/nuv-download/releases/download/v1.34.11-2.10.7/NUV-Windows-1.34.11.zip",
+    "NUV-Windows.zip": "https://github.com/hyeongom/nuv-download/releases/download/v1.34.12-2.10.7/NUV-Windows-1.34.12.zip",
     "NUV-Browser-Extension-0.11.2.zip": "https://github.com/hyeongom/nuv-download/releases/download/browser-extension-v0.11.2/NUV-Browser-Extension-0.11.2.zip"
   },
   "sha256": {
     "NUV-Android.apk": "c663fd8e7c3b1cd2c7107977041568db3f85eaef299057af2c03a2e2886075ed",
-    "NUV-Windows.zip": "1def5caf21bfe809f14f03c75720e71867303a206837d6cf3e7972b330dc7e9f",
+    "NUV-Windows.zip": "f1f3e38d9e52f7958fb5fce8a085c00cd5556a2a682a7b3b3ade83123ed52d9c",
     "NUV-Browser-Extension-0.11.2.zip": "474f4ef09fd4ff3568be7eecd52b46a8e654a9f9e42876dfb092e5ed7da7a2b0"
   },
-  "notes": "PC 1.34.11에서 달력 표의 열 제목으로 달 지출, 연 지출, 총 지출을 사용할 수 있습니다. 각 행까지 지출을 누적하며 달 지출은 매월 1일, 연 지출은 매년 1월 1일에 새로 시작합니다. 총 지출은 전체 기간에 걸쳐 이어집니다. − 또는 지출 열이 있으면 해당 열의 금액을 합치고, 둘 다 없으면 음수 입력을 지출로 계산합니다. TXT와 메모장 표 내보내기에도 적용됩니다.",
+  "notes": "PC 1.34.12에서는 세이프박스로 옮긴 금액을 달 지출·연 지출·총 지출에서 제외합니다. 지출 금액 왼쪽의 사유에 ‘세이프박스’를 입력하면 잔액에는 출금이 그대로 반영됩니다. 지출 열이 하나이고 지출 사유가 비었다면 첫 번째 항목 또는 구분 열도 확인합니다. 입금 사유만 세이프박스인 경우 같은 행의 실제 지출은 그대로 계산합니다.",
   "channel": "stable",
   "browserExtension": "0.11.2",
   "recoveryDownloads": {
     "NUV-Windows.zip": [
-      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.34.11.zip.part1",
-      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.34.11.zip.part2",
-      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.34.11.zip.part3"
+      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.34.12.zip.part1",
+      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.34.12.zip.part2",
+      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.34.12.zip.part3"
     ],
     "NUV-Android.apk": "https://hyeongom.github.io/nuv-download/recovery/NUV-Android-2.10.7.apk",
     "NUV-Browser-Extension-0.11.2.zip": "https://hyeongom.github.io/nuv-download/recovery/NUV-Browser-Extension-0.11.2.zip"
   },
   "androidNotes": "PC 1.33.3 / Android 2.10.7: 같은 공유기의 PC·휴대폰 연결 복구를 개선했습니다. 정식·테스트 PC 검색을 구분하고 검색 패킷 재시도와 저장 주소 직접 검색을 추가했습니다. PC 연결·검색 처리가 종료되면 자동 복구하고 네트워크 주소를 갱신합니다. 모바일 새로고침은 이전 자동 연결을 정리한 뒤 재검색하며, 일시적인 통신 실패는 재확인합니다. 변경된 연결 주소를 저장하고 앱 복귀 시 연결 확인을 재개합니다. 기존 계정 인증·등록·HTTPS 인증서 확인을 유지하며 별도 중계 서버는 추가하지 않습니다. PC와 휴대폰을 모두 업데이트하세요.",
-  "pcNotes": "PC 1.34.11에서 달력 표의 열 제목으로 달 지출, 연 지출, 총 지출을 사용할 수 있습니다. 각 행까지 지출을 누적하며 달 지출은 매월 1일, 연 지출은 매년 1월 1일에 새로 시작합니다. 총 지출은 전체 기간에 걸쳐 이어집니다. − 또는 지출 열이 있으면 해당 열의 금액을 합치고, 둘 다 없으면 음수 입력을 지출로 계산합니다. TXT와 메모장 표 내보내기에도 적용됩니다.",
+  "pcNotes": "PC 1.34.12에서는 세이프박스로 옮긴 금액을 달 지출·연 지출·총 지출에서 제외합니다. 지출 금액 왼쪽의 사유에 ‘세이프박스’를 입력하면 잔액에는 출금이 그대로 반영됩니다. 지출 열이 하나이고 지출 사유가 비었다면 첫 번째 항목 또는 구분 열도 확인합니다. 입금 사유만 세이프박스인 경우 같은 행의 실제 지출은 그대로 계산합니다.",
   "browserExtensionNotes": "확장 0.11.2: YouTube·Netflix·Disney+·치지직의 여러 영상 탭 자동 적용을 서비스별로 켜고 끌 수 있습니다. 켜면 해당 서비스의 모든 영상 탭, 끄면 현재 보는 탭을 우선합니다. Netflix 다음 화 자동 재생을 포함해 PC에서 켜둔 자동 기능만 적용합니다. 기존 YouTube 설정은 유지합니다. 긴 사용법과 권한·설치 설명은 접었다 펼칠 수 있으며 연결 상태와 오류는 바로 표시합니다. PC 앱 업데이트나 추가 권한은 필요하지 않습니다."
 }
