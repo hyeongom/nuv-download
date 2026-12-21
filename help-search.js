@@ -35,9 +35,47 @@ function topicOverview(data,query){
  const topic=matches[0].topic,ids=[topic.primary,...topic.sources.filter(id=>id!==topic.primary)];
  return{status:'found',intent:definition?'definition':'usage',topic,results:ids.map((id,i)=>({id,article:data.articles.find(a=>a.id===id),score:100-i})).filter(r=>r.article)};
 }
+// New features have multi-word controls that overlap the general help topics.
+function featureMatches(data,q){
+ const mobile=/휴대폰|핸드폰|스마트폰|모바일|안드로이드|android|폰/.test(q);
+ const table=!/화살표|시간표|목표|발표/.test(q)&&/^표(?!시|준)|달력표|가계부|테이블|날짜별로기록|달력에서표|캘린더표|표(를|가|편집|수정|확인|보기|연결|작성|입력|저장|추가|만들|어떻게|사용|열기|보고|열어|내보내)|폰(에서|으로)?표$/.test(q);
+ let first='';
+ if(/로그인(이)?풀|로그인유지|토큰갱신/.test(q))first='28-4';
+ else if(/앱별f키와보조키보드/.test(q))first='31-1';
+ else if(/배너|베너|내광고센터|스폰서/.test(q))first='29-3';
+ else if(/접근성|제한된설정/.test(q))first=/잠|안돼|안되|비활성|사용버튼|제한/.test(q)?'29-2':'29-1';
+ else if(mobile&&/달력|캘린더/.test(q)&&!/위젯|일정/.test(q))first='28-1';
+ else if(mobile&&table&&!/위젯/.test(q))first=/수정|편집|추가|저장|입력|변경/.test(q)?'28-2':'28-1';
+ else if(mobile&&/건너|스킵|광고|오프닝|줄거리|다음화/.test(q))first=/넷플|netflix|줄거리|시리즈재생/.test(q)?'29-4':'29-1';
+ else if(/위젯/.test(q))first=/배터리|잔량|환율|날씨|강수|미세먼지/.test(q)?'32-5':/프로필|일정|표의|위젯에표표시|오늘값|디데이|dday|가계부|보유금액/.test(q)?'32-3':/cpu|gpu|fps|클립보드|성능|핑|오디오|온도|메모리/.test(q)?'32-4':/프리셋|숨기|표시|단축키|위젯키|키로/.test(q)?'32-2':'32-1';
+ else if(/보조키보드|키보드지정|키보드연결|키보드등록|키보드인식/.test(q))first=/오류|안돼|안되|안인식|드라이버|재시작|재부팅|멈/.test(q)?'31-4':/이름|끄기|켜기|연결키|해제키|끊기|전환/.test(q)?'31-3':'31-2';
+ else if(/f키/.test(q)&&/앱별|앱마다|게임|크롬|우선|특정앱|프로그램별/.test(q))first='31-1';
+ else if(/여러|두개|동시|모든|모두|2개/.test(q)&&/탭|유튜브|youtube|넷플릭스/.test(q)&&/유튜브|영상|넷플|치지직|건너|자동|광고|youtube/.test(q))first='30-2';
+ else if(/이자|금리|연이율/.test(q))first='27-6';
+ else if(table&&/행(을|추가|순서|이동|삭제)|같은날|줄추가|줄을추가/.test(q))first='26-2';
+ else if(/복사|삭제/.test(q)&&table&&!/행|열/.test(q))first='26-3';
+ else if(/열연결|열을연결|열끼리|열별합계/.test(q))first='27-4';
+ else if(/항목별|수량|개수합|갯수|개수를합/.test(q))first='27-5';
+ else if(/세이프박스|보유금액|보유액/.test(q))first='27-3';
+ if(!first&&/달력에서표|캘린더표/.test(q)&&!/합계|지출|입력열|이자|내보내기|수량|명령어/.test(q))first='26-1';
+ if(/건너|스킵|오프닝|줄거리|광고/.test(q)&&/유튜브|youtube|치지직|넷플|디즈니/.test(q)&&!first&&!/이전화|다음화|디버깅|방송|OBS|채팅/.test(q))first=mobile?'29-1':'30-1';
+ const matched=data.articles.filter(a=>a.keywords).map(a=>{
+   const matches=a.keywords.map(normalize).filter(k=>k&&q.includes(k)&&!(k.startsWith('표')&&/화살표|발표|시간표|목표/.test(q)));
+   const score=(a.id==='guide-'+first?100:0)+Math.max(0,...matches.map(k=>k.length))*4+matches.length;
+   return {id:a.id,article:a,score};
+ }).filter(r=>r.score>0).sort((a,b)=>b.score-a.score);
+ if(!matched.length&&table)matched.push({id:'guide-26-1',article:data.articles.find(a=>a.id==='guide-26-1'),score:1});
+ if(!matched.length||!matched[0].article)return null;
+ if(!first&&matched[0].score<12&&/발표|목표|화살표|시간표/.test(q))return null;
+ const main=matched[0].article;
+ const related=data.articles.filter(a=>a.chapter===main.chapter&&!matched.some(x=>x.id===a.id)).map(article=>({id:article.id,article,score:0}));
+ return {status:'found',results:[...matched,...related]};
+}
 function search(data,raw){
 const query=String(raw||'').trim().slice(0,500),q=normalize(query),qt=tags(query);
 if(!q)return{status:'empty',results:[]};
+if(/날씨|환율/.test(q)&&/오늘|내일|지금|현재|알려/.test(q)&&!/위젯|nuv|설정|표시|추가|등록/.test(q))return {status:'none',results:[]};
+const current=featureMatches(data,q);if(current)return current;
 if(isBasicKeyUsage(query))return{status:'found',intent:'usage',results:['guide-4-1','guide-5-1','guide-5-7','guide-4-2'].map((id,i)=>({id,article:data.articles.find(a=>a.id===id),score:100-i})).filter(r=>r.article)};
 if(isKeyVisibility(query))return{status:'found',results:['guide-4-3','guide-6-1','guide-17-2','guide-17-4','guide-4-2'].map((id,i)=>({id,article:data.articles.find(a=>a.id===id),score:100-i})).filter(r=>r.article)};
 // A generic launch failure is not evidence of an F-key problem.

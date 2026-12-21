@@ -4,3 +4,22 @@
 .troubleshooting{margin:22px 0;border:1px solid #58778c;border-radius:12px;padding:15px;background:#192027;scroll-margin-top:20px}.troubleshooting>summary{cursor:pointer;color:#b6dcff;font-weight:600;font-size:14px}.troubleshooting p,.troubleshooting li{font-size:14px;line-height:1.8;overflow-wrap:anywhere}.trouble-fields{display:grid;gap:14px;margin:18px 0}.troubleshooting label{display:block;font-size:13px;color:#ddd;line-height:1.6;margin-bottom:7px}.troubleshooting select,.troubleshooting input,.troubleshooting textarea{box-sizing:border-box;width:100%;min-width:0;max-width:100%;padding:11px 9px;color:#eee;background:#111b24;border:1px solid #526574;border-radius:7px;font:inherit;font-size:13px}.troubleshooting select{white-space:normal}.trouble-result h3{font-size:17px;margin:22px 0 10px;line-height:1.6}.trouble-check{margin:18px 0;padding:14px;border:1px solid #3f5361;border-radius:10px}.trouble-check h4{margin:0;font-size:14px;line-height:1.7;color:#d3e9fa}.trouble-advice{border-left:2px solid #83c7b6;padding:10px 12px;background:#1b302d}.trouble-advice[hidden]{display:none}.trouble-result details{font-size:13px;padding:12px 0}.trouble-result details a{display:block;color:#aad6ff;margin-top:10px}.troubleshooting button{border:1px solid #526574;padding:10px 12px;min-height:42px;background:#202f3b;color:#eef5ff;border-radius:7px;cursor:pointer}.troubleshooting summary:focus-visible,.troubleshooting select:focus-visible,.troubleshooting button:focus-visible{outline:2px solid #83bfff;outline-offset:3px}
 .device-help{font-size:13px;line-height:1.8;border:1px solid #465d6e;border-radius:8px;padding:12px}.device-help summary{cursor:pointer;color:#b6dcff}.device-help ul{padding-left:20px}.device-help li{margin:10px 0}.trouble-result a{color:#b6dcff}.trouble-result ol{padding-left:22px}
 .advanced-checks[hidden]{display:none}.advanced-checks{margin-top:24px;padding-top:18px;border-top:1px solid #526574}.first-aid h3,.advanced-checks>h3{font-size:17px;line-height:1.7}.first-aid ol{padding-left:23px}.first-aid li{margin:14px 0}.first-aid details{font-size:13px;line-height:1.8}.first-aid details a{display:block;color:#b6dcff;margin:8px 0}
+
+/* Shortcuts to the same searchable instructions on both pages. */
+.guide-links{border-top:1px solid #363636;padding-top:21px;margin:26px 0}
+.latest-change{border-left:3px solid #74b7ff;margin:22px 0 0;padding:12px 16px;background:#1b2129;border-radius:0 9px 9px 0;line-height:1.55;overflow-wrap:anywhere}
+.latest-change h2{font-size:13px;margin:0 0 4px;color:#a9d2ff}
+.latest-change p{font-size:14px;color:#eee;margin:0 0 5px;word-break:keep-all;overflow-wrap:anywhere}
+.latest-change a{font-size:13px}
+.guide-links .guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.guide-grid a{display:flex;gap:10px;align-items:center;justify-content:space-between;border:1px solid #383838;background:#1e1e1e;padding:12px 14px;border-radius:10px;text-decoration:none;min-height:50px;line-height:1.5}
+.guide-grid a:hover,.guide-grid a:focus-visible{border-color:#74b7ff;background:#202832}
+.guide-grid span{display:block;min-width:0;color:#f5f5f5;font-weight:650;font-size:14px;word-break:keep-all;overflow-wrap:anywhere}
+.guide-grid small{display:block;color:#b8bec8;font-size:12px;font-weight:400;margin-top:3px}
+.guide-grid a::after{content:'→';font-size:16px;flex:none}
+
+#guide .guide-links{margin-top:18px}
+#guide .guide-links summary{cursor:pointer;color:#a9d2ff;font-weight:600}
+#guide .guide-links[open] summary{margin-bottom:12px}
+.guide[id]{scroll-margin-top:86px}
+@media(max-width:540px){.guide-links .guide-grid{grid-template-columns:1fr;gap:6px}.guide-grid a{padding:9px 12px}.guide-grid small{margin-top:1px}}

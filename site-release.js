@@ -15,6 +15,18 @@ fetch('version.json', {cache: 'no-store'}).then(response => {
   });
   const extension = Object.entries(feed.downloads || {}).find(([name]) => name.startsWith('NUV-Browser-Extension-'));
   if (extension && allowed(extension[1])) document.querySelector('[data-extension-download]').href = extension[1];
+  // Show one summary from the latest release, independent of the per-platform history.
+  const latest=document.querySelector('#latest-change');
+  if(latest && typeof feed.notes==='string' && feed.notes.trim()){
+    const firstLine=feed.notes.trim().split(/\r?\n/)[0];
+    const stop=firstLine.indexOf('다. ');
+    latest.querySelector('p').textContent=stop<0 ? firstLine : firstLine.slice(0,stop+2);
+    const link=latest.querySelector('a');
+    if(!feed.notes.startsWith('Android 2.12.1 · YouTube')){
+      link.textContent='패치노트 보기 →';
+      link.href='#notes';
+    }
+  }
   const pcNotes = feed.pcNotes || (!feed.androidNotes ? feed.notes : null);
   if (typeof pcNotes === 'string' && pcNotes.trim()) document.querySelector('#latest-pc-notes').textContent = pcNotes;
 }).catch(() => { /* Keep the verified download links supplied in the HTML. */ });
