@@ -1,7 +1,7 @@
 window.NUV_HELP_DATA = {
   "version": "2026-12-25",
   "versions": {
-    "pc": "1.38.2",
+    "pc": "1.38.3",
     "android": "2.13.0",
     "extension": "0.11.2"
   },

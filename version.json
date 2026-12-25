@@ -1,30 +1,30 @@
 {
-  "windows": "1.38.2",
+  "windows": "1.38.3",
   "android": "2.13.0",
   "androidVersionCode": 54,
   "downloads": {
     "NUV-Android.apk": "https://github.com/hyeongom/nuv-download/releases/download/v1.38.0-2.13.0/NUV-Android.apk",
-    "NUV-Windows.zip": "https://github.com/hyeongom/nuv-download/releases/download/v1.38.2-2.13.0/NUV-Windows-1.38.2.zip",
+    "NUV-Windows.zip": "https://github.com/hyeongom/nuv-download/releases/download/v1.38.3-2.13.0/NUV-Windows-1.38.3.zip",
     "NUV-Browser-Extension-0.11.2.zip": "https://github.com/hyeongom/nuv-download/releases/download/browser-extension-v0.11.2/NUV-Browser-Extension-0.11.2.zip"
   },
   "sha256": {
     "NUV-Android.apk": "d1664a20010f8e4a8b9af7712007d4d3d02e85fd73bd1e1d32a186a7c75368eb",
-    "NUV-Windows.zip": "dbe4539f89d18a51d0c49000e5ea6f9a284299b56bd51f82aa651c48ac12491f",
+    "NUV-Windows.zip": "05d04d282052d448c31a33db9a854304bdc0194702cfc6d597365867610f42ef",
     "NUV-Browser-Extension-0.11.2.zip": "474f4ef09fd4ff3568be7eecd52b46a8e654a9f9e42876dfb092e5ed7da7a2b0"
   },
-  "notes": "PC 1.38.2 | 어두운 테마에서 메인 화면의 배경색을 통일했습니다.",
+  "notes": "PC 1.38.3 | 창이 겹쳐도 구분하기 쉽도록 테두리를 추가했습니다.",
   "channel": "stable",
   "browserExtension": "0.11.2",
   "recoveryDownloads": {
     "NUV-Windows.zip": [
-      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.38.2.zip.part1",
-      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.38.2.zip.part2",
-      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.38.2.zip.part3"
+      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.38.3.zip.part1",
+      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.38.3.zip.part2",
+      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.38.3.zip.part3"
     ],
     "NUV-Android.apk": "https://hyeongom.github.io/nuv-download/recovery/NUV-Android-2.13.0.apk",
     "NUV-Browser-Extension-0.11.2.zip": "https://hyeongom.github.io/nuv-download/recovery/NUV-Browser-Extension-0.11.2.zip"
   },
   "androidNotes": "Android 2.13.0 · PC 키패드, 휴대폰, 포인트, 설정을 하단 탭으로 나눴습니다. 휴대폰 탭에서 앱별 자동 건너뛰기를 설정하고, 포인트 탭에서 PC와 같은 계정으로 적립과 이용권 연장을 할 수 있습니다.",
-  "pcNotes": "PC 1.38.2 · 앱을 열거나 테마를 바꿀 때 상단과 키패드 배경이 다른 색으로 덮이는 문제를 수정했습니다. 기존 화면과 새 화면 모두 같은 어두운 배경색을 사용하며 키 색상과 미니 화면의 풍경은 유지됩니다.",
+  "pcNotes": "PC 1.38.3 · 다른 창을 선택해도 NUV 창의 네 변에 얇은 테두리가 남습니다. 어두운 테마와 밝은 테마에 맞춰 선 색이 바뀌며, 메인 창을 최대화하면 선이 사라집니다.",
   "browserExtensionNotes": "확장 0.11.2: YouTube·Netflix·Disney+·치지직의 여러 영상 탭 자동 적용을 서비스별로 켜고 끌 수 있습니다. 켜면 해당 서비스의 모든 영상 탭, 끄면 현재 보는 탭을 우선합니다. Netflix 다음 화 자동 재생을 포함해 PC에서 켜둔 자동 기능만 적용합니다. 기존 YouTube 설정은 유지합니다. 긴 사용법과 권한·설치 설명은 접었다 펼칠 수 있으며 연결 상태와 오류는 바로 표시합니다. PC 앱 업데이트나 추가 권한은 필요하지 않습니다."
 }
