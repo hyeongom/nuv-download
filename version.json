@@ -1,30 +1,30 @@
 {
-  "windows": "1.38.4",
-  "android": "2.13.1",
-  "androidVersionCode": 55,
+  "windows": "1.38.5",
+  "android": "2.13.2",
+  "androidVersionCode": 56,
   "downloads": {
-    "NUV-Android.apk": "https://github.com/hyeongom/nuv-download/releases/download/v1.38.4-2.13.1/NUV-Android.apk",
-    "NUV-Windows.zip": "https://github.com/hyeongom/nuv-download/releases/download/v1.38.4-2.13.1/NUV-Windows-1.38.4.zip",
+    "NUV-Android.apk": "https://github.com/hyeongom/nuv-download/releases/download/v1.38.5-2.13.2/NUV-Android.apk",
+    "NUV-Windows.zip": "https://github.com/hyeongom/nuv-download/releases/download/v1.38.5-2.13.2/NUV-Windows-1.38.5.zip",
     "NUV-Browser-Extension-0.11.2.zip": "https://github.com/hyeongom/nuv-download/releases/download/browser-extension-v0.11.2/NUV-Browser-Extension-0.11.2.zip"
   },
   "sha256": {
-    "NUV-Android.apk": "6f98b814cc340136cd5753c780c9071936ba3ce411f6834d23f0ae1a607b96d4",
-    "NUV-Windows.zip": "a3d1efd1f6d1c70a0ae6b62b2cbc2f38d007971e63f7c877457f316a73deb3c1",
+    "NUV-Android.apk": "7a03510bfb83708dd82cce50dbae01a4fb5e24c4edbb17725f7643140fff150a",
+    "NUV-Windows.zip": "77931567c5c43fefcd52a36d6384d4b773a1ad67e624212429dd297b22edb9fc",
     "NUV-Browser-Extension-0.11.2.zip": "474f4ef09fd4ff3568be7eecd52b46a8e654a9f9e42876dfb092e5ed7da7a2b0"
   },
-  "notes": "PC 1.38.4 · Android 2.13.1 | 상단 알림 종에서 전체 공지와 개인 공지를 확인하세요.",
+  "notes": "PC 1.38.5 · Android 2.13.2 | 포인트 화면에서 자동 연장 설정을 항상 확인할 수 있습니다.",
   "channel": "stable",
   "browserExtension": "0.11.2",
   "recoveryDownloads": {
     "NUV-Windows.zip": [
-      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.38.4.zip.part1",
-      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.38.4.zip.part2",
-      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.38.4.zip.part3"
+      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.38.5.zip.part1",
+      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.38.5.zip.part2",
+      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.38.5.zip.part3"
     ],
-    "NUV-Android.apk": "https://hyeongom.github.io/nuv-download/recovery/NUV-Android-2.13.1.apk",
+    "NUV-Android.apk": "https://hyeongom.github.io/nuv-download/recovery/NUV-Android-2.13.2.apk",
     "NUV-Browser-Extension-0.11.2.zip": "https://hyeongom.github.io/nuv-download/recovery/NUV-Browser-Extension-0.11.2.zip"
   },
-  "androidNotes": "Android 2.13.1 · PC 키패드, 휴대폰, 포인트, 설정 탭 상단의 종을 누르면 전체 공지와 개인 공지를 볼 수 있습니다. 읽음 상태는 로그인한 계정별로 각 기기에 저장됩니다.",
-  "pcNotes": "PC 1.38.4 · 기존 화면과 새 화면 모두 설정 옆에 알림 종이 생겼습니다. 빨간 숫자는 읽지 않은 공지 수입니다. 종을 누르면 현재 공지를 볼 수 있고, Esc를 누르면 키패드로 돌아갑니다.",
+  "androidNotes": "Android 2.13.2 · 포인트 탭에 자동 연장 설정과 이용 조건이 항상 표시됩니다. 켜기 전에 기간과 차감 포인트를 확인하고, 같은 화면에서 언제든 끌 수 있습니다.",
+  "pcNotes": "PC 1.38.5 · 설정 → 계정 및 플랜 → 포인트에서 자동 연장 상태를 확인하세요. 포인트 이용권을 교환한 뒤 1일, 7일, 30일 중 기간을 선택하고 자동 연장 켜기를 누르면 됩니다.",
   "browserExtensionNotes": "확장 0.11.2: YouTube·Netflix·Disney+·치지직의 여러 영상 탭 자동 적용을 서비스별로 켜고 끌 수 있습니다. 켜면 해당 서비스의 모든 영상 탭, 끄면 현재 보는 탭을 우선합니다. Netflix 다음 화 자동 재생을 포함해 PC에서 켜둔 자동 기능만 적용합니다. 기존 YouTube 설정은 유지합니다. 긴 사용법과 권한·설치 설명은 접었다 펼칠 수 있으며 연결 상태와 오류는 바로 표시합니다. PC 앱 업데이트나 추가 권한은 필요하지 않습니다."
 }
