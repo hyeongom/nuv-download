@@ -22,11 +22,12 @@ fetch('version.json', {cache: 'no-store'}).then(response => {
     const stop=firstLine.indexOf('다. ');
     latest.querySelector('p').textContent=stop<0 ? firstLine : firstLine.slice(0,stop+2);
     const link=latest.querySelector('a');
-    if(!feed.notes.startsWith('Android 2.12.1 · YouTube')){
+    if(link){
       link.textContent='패치노트 보기 →';
       link.href='#notes';
     }
   }
+  if(feed.androidNotes && document.querySelector('#latest-android-notes')) document.querySelector('#latest-android-notes').textContent=feed.androidNotes;
   const pcNotes = feed.pcNotes || (!feed.androidNotes ? feed.notes : null);
   if (typeof pcNotes === 'string' && pcNotes.trim()) document.querySelector('#latest-pc-notes').textContent = pcNotes;
 }).catch(() => { /* Keep the verified download links supplied in the HTML. */ });

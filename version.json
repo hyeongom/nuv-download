@@ -1,30 +1,30 @@
 {
-  "windows": "1.37.0",
-  "android": "2.12.1",
-  "androidVersionCode": 53,
+  "windows": "1.38.0",
+  "android": "2.13.0",
+  "androidVersionCode": 54,
   "downloads": {
-    "NUV-Android.apk": "https://github.com/hyeongom/nuv-download/releases/download/v1.37.0-2.12.1/NUV-Android.apk",
-    "NUV-Windows.zip": "https://github.com/hyeongom/nuv-download/releases/download/v1.37.0-2.12.0/NUV-Windows-1.37.0.zip",
+    "NUV-Android.apk": "https://github.com/hyeongom/nuv-download/releases/download/v1.38.0-2.13.0/NUV-Android.apk",
+    "NUV-Windows.zip": "https://github.com/hyeongom/nuv-download/releases/download/v1.38.0-2.13.0/NUV-Windows-1.38.0.zip",
     "NUV-Browser-Extension-0.11.2.zip": "https://github.com/hyeongom/nuv-download/releases/download/browser-extension-v0.11.2/NUV-Browser-Extension-0.11.2.zip"
   },
   "sha256": {
-    "NUV-Android.apk": "41799b4d8e8c5823dad5aca35eb569b0c28bcc940bfa525fa3a15a750600f6aa",
-    "NUV-Windows.zip": "a3a79d321047285ce84318f3f009b368a0f1e1221753093e9e8a3e0fad388b5c",
+    "NUV-Android.apk": "d1664a20010f8e4a8b9af7712007d4d3d02e85fd73bd1e1d32a186a7c75368eb",
+    "NUV-Windows.zip": "c7a43851b3ac0ea7db9cbd552f97ce404e920e03003b73d90af692ff23710e20",
     "NUV-Browser-Extension-0.11.2.zip": "474f4ef09fd4ff3568be7eecd52b46a8e654a9f9e42876dfb092e5ed7da7a2b0"
   },
-  "notes": "Android 2.12.1 · YouTube 광고를 건너뛴 뒤 왼쪽 아래에 남는 스폰서 배너를 자동으로 닫습니다. 광고 배너의 더보기(⋮)와 ‘내 광고 센터’ 아래 ‘닫기’가 확인될 때만 동작합니다. 설정 → 자동 건너뛰기 → YouTube · 광고 건너뛰기 아래에서 배너 닫기만 끌 수 있습니다.",
+  "notes": "PC 1.38.0 · Android 2.13.0 | PC와 휴대폰의 화면을 개편하고 포인트 적립과 이용권 교환을 추가했습니다.",
   "channel": "stable",
   "browserExtension": "0.11.2",
   "recoveryDownloads": {
     "NUV-Windows.zip": [
-      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.37.0.zip.part1",
-      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.37.0.zip.part2",
-      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.37.0.zip.part3"
+      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.38.0.zip.part1",
+      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.38.0.zip.part2",
+      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.38.0.zip.part3"
     ],
-    "NUV-Android.apk": "https://hyeongom.github.io/nuv-download/recovery/NUV-Android-2.12.1.apk",
+    "NUV-Android.apk": "https://hyeongom.github.io/nuv-download/recovery/NUV-Android-2.13.0.apk",
     "NUV-Browser-Extension-0.11.2.zip": "https://hyeongom.github.io/nuv-download/recovery/NUV-Browser-Extension-0.11.2.zip"
   },
-  "androidNotes": "Android 2.12.1 · YouTube 광고를 건너뛴 뒤 왼쪽 아래에 남는 스폰서 배너를 자동으로 닫습니다. 광고 배너의 더보기(⋮)와 ‘내 광고 센터’ 아래 ‘닫기’가 확인될 때만 동작합니다. 설정 → 자동 건너뛰기 → YouTube · 광고 건너뛰기 아래에서 배너 닫기만 끌 수 있습니다.",
-  "pcNotes": "PC 1.37.0 · Android 2.12.0 | 휴대폰 메인 화면의 ‘표’에서 연결된 PC의 달력 표를 월별로 확인하고 수정할 수 있습니다. 날짜나 값을 눌러 한 행씩 저장하거나 같은 날짜에 행을 추가하세요. 합계·지출·세이프박스·보유 금액은 PC에서 다시 계산합니다. PC에서 먼저 수정된 표는 덮어쓰지 않습니다.",
+  "androidNotes": "Android 2.13.0 · PC 키패드, 휴대폰, 포인트, 설정을 하단 탭으로 나눴습니다. 휴대폰 탭에서 앱별 자동 건너뛰기를 설정하고, 포인트 탭에서 PC와 같은 계정으로 적립과 이용권 연장을 할 수 있습니다.",
+  "pcNotes": "PC 1.38.0 · 기존 화면과 새 화면을 선택할 수 있습니다. 화면과 아이콘에서 모양을 바꾸고, 설정에서 자주 쓰는 기능만 표시하세요. 계정 및 플랜에서 포인트 적립과 이용권 교환을 지원합니다.",
   "browserExtensionNotes": "확장 0.11.2: YouTube·Netflix·Disney+·치지직의 여러 영상 탭 자동 적용을 서비스별로 켜고 끌 수 있습니다. 켜면 해당 서비스의 모든 영상 탭, 끄면 현재 보는 탭을 우선합니다. Netflix 다음 화 자동 재생을 포함해 PC에서 켜둔 자동 기능만 적용합니다. 기존 YouTube 설정은 유지합니다. 긴 사용법과 권한·설치 설명은 접었다 펼칠 수 있으며 연결 상태와 오류는 바로 표시합니다. PC 앱 업데이트나 추가 권한은 필요하지 않습니다."
 }

@@ -75,6 +75,13 @@ function search(data,raw){
 const query=String(raw||'').trim().slice(0,500),q=normalize(query),qt=tags(query);
 if(!q)return{status:'empty',results:[]};
 if(/날씨|환율/.test(q)&&/오늘|내일|지금|현재|알려/.test(q)&&!/위젯|nuv|설정|표시|추가|등록/.test(q))return {status:'none',results:[]};
+const quick=/자동연장|포인트차감/.test(q)?'33-3':/이용권교환|이용권가격|포인트교환|포인트로|이용권연장/.test(q)?'33-2':/포인트|적립한도|적립하기/.test(q)?'33-1':/하단메뉴|하단탭|휴대폰탭|pc키패드|모바일메뉴/.test(q)?'34-1':null;
+if(quick){const primary=data.articles.find(a=>a.id==='guide-'+quick);if(primary)return {status:'found',results:[primary,...data.articles.filter(a=>a.chapter===primary.chapter&&a!==primary)].map((article,i)=>({id:article.id,article,score:100-i}))};}
+const screenTopic=/풍경|풍경시계|날씨지역/.test(q)?4:/화면사용자지정|숨긴메뉴|메뉴숨기|표숨기|화면배치편집/.test(q)?2:/동작검색|표열기키|키편집모드/.test(q)?3:/기존화면|새화면|화면과아이콘|앱아이콘변경|작업중심|키중심|간결하게|시작화면/.test(q)?1:0;
+if(screenTopic){
+ const article=data.articles.find(a=>a.id==='guide-2-screen-'+screenTopic);
+ if(article)return{status:'found',results:[{id:article.id,article,score:100}]};
+}
 const current=featureMatches(data,q);if(current)return current;
 if(isBasicKeyUsage(query))return{status:'found',intent:'usage',results:['guide-4-1','guide-5-1','guide-5-7','guide-4-2'].map((id,i)=>({id,article:data.articles.find(a=>a.id===id),score:100-i})).filter(r=>r.article)};
 if(isKeyVisibility(query))return{status:'found',results:['guide-4-3','guide-6-1','guide-17-2','guide-17-4','guide-4-2'].map((id,i)=>({id,article:data.articles.find(a=>a.id===id),score:100-i})).filter(r=>r.article)};
