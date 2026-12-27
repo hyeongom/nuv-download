@@ -1,30 +1,30 @@
 {
-  "windows": "1.38.5",
-  "android": "2.13.2",
-  "androidVersionCode": 56,
+  "windows": "1.38.6",
+  "android": "2.13.3",
+  "androidVersionCode": 57,
   "downloads": {
-    "NUV-Android.apk": "https://github.com/hyeongom/nuv-download/releases/download/v1.38.5-2.13.2/NUV-Android.apk",
-    "NUV-Windows.zip": "https://github.com/hyeongom/nuv-download/releases/download/v1.38.5-2.13.2/NUV-Windows-1.38.5.zip",
+    "NUV-Android.apk": "https://github.com/hyeongom/nuv-download/releases/download/v1.38.6-2.13.3/NUV-Android.apk",
+    "NUV-Windows.zip": "https://github.com/hyeongom/nuv-download/releases/download/v1.38.6-2.13.3/NUV-Windows-1.38.6.zip",
     "NUV-Browser-Extension-0.11.2.zip": "https://github.com/hyeongom/nuv-download/releases/download/browser-extension-v0.11.2/NUV-Browser-Extension-0.11.2.zip"
   },
   "sha256": {
-    "NUV-Android.apk": "7a03510bfb83708dd82cce50dbae01a4fb5e24c4edbb17725f7643140fff150a",
-    "NUV-Windows.zip": "77931567c5c43fefcd52a36d6384d4b773a1ad67e624212429dd297b22edb9fc",
+    "NUV-Android.apk": "3aa060dbd46ccc5bcddd283bcf4eb59d5d1ccb1a0ba8311095e7bb285cdedf79",
+    "NUV-Windows.zip": "0076093980aa3c64d9c5ab082e346d0ed541652bd31f1cb82daa10814788137b",
     "NUV-Browser-Extension-0.11.2.zip": "474f4ef09fd4ff3568be7eecd52b46a8e654a9f9e42876dfb092e5ed7da7a2b0"
   },
-  "notes": "PC 1.38.5 · Android 2.13.2 | 포인트 화면에서 자동 연장 설정을 항상 확인할 수 있습니다.",
+  "notes": "PC 1.38.6 · Android 2.13.3 | 영수증과 거래내역 사진을 읽어 표에 추가할 수 있어요. PC에서는 카카오뱅크 엑셀도 지원합니다.",
   "channel": "stable",
   "browserExtension": "0.11.2",
   "recoveryDownloads": {
     "NUV-Windows.zip": [
-      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.38.5.zip.part1",
-      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.38.5.zip.part2",
-      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.38.5.zip.part3"
+      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.38.6.zip.part1",
+      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.38.6.zip.part2",
+      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.38.6.zip.part3"
     ],
-    "NUV-Android.apk": "https://hyeongom.github.io/nuv-download/recovery/NUV-Android-2.13.2.apk",
+    "NUV-Android.apk": "https://hyeongom.github.io/nuv-download/recovery/NUV-Android-2.13.3.apk",
     "NUV-Browser-Extension-0.11.2.zip": "https://hyeongom.github.io/nuv-download/recovery/NUV-Browser-Extension-0.11.2.zip"
   },
-  "androidNotes": "Android 2.13.2 · 포인트 탭에 자동 연장 설정과 이용 조건이 항상 표시됩니다. 켜기 전에 기간과 차감 포인트를 확인하고, 같은 화면에서 언제든 끌 수 있습니다.",
-  "pcNotes": "PC 1.38.5 · 설정 → 계정 및 플랜 → 포인트에서 자동 연장 상태를 확인하세요. 포인트 이용권을 교환한 뒤 1일, 7일, 30일 중 기간을 선택하고 자동 연장 켜기를 누르면 됩니다.",
+  "androidNotes": "Android 2.13.3 · PC도 1.38.6 이상으로 업데이트한 뒤 연결하세요. 표 → 사진 입력에서 영수증을 찍거나 거래내역 캡처를 고르면 연결한 PC에서 문자를 인식합니다. 결과를 확인하고 표에 추가를 누르세요.",
+  "pcNotes": "PC 1.38.6 · 표에서 사진 입력 또는 엑셀 입력을 누르세요. 날짜, 입출금, 금액과 내역을 확인한 뒤 선택한 거래만 추가합니다. 같은 날짜에 방향과 금액이 일치하는 기존 거래가 있으면 처음에는 선택하지 않습니다.",
   "browserExtensionNotes": "확장 0.11.2: YouTube·Netflix·Disney+·치지직의 여러 영상 탭 자동 적용을 서비스별로 켜고 끌 수 있습니다. 켜면 해당 서비스의 모든 영상 탭, 끄면 현재 보는 탭을 우선합니다. Netflix 다음 화 자동 재생을 포함해 PC에서 켜둔 자동 기능만 적용합니다. 기존 YouTube 설정은 유지합니다. 긴 사용법과 권한·설치 설명은 접었다 펼칠 수 있으며 연결 상태와 오류는 바로 표시합니다. PC 앱 업데이트나 추가 권한은 필요하지 않습니다."
 }
