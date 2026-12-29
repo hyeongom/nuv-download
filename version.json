@@ -1,30 +1,30 @@
 {
-  "windows": "1.38.9",
-  "android": "2.13.5",
-  "androidVersionCode": 59,
+  "windows": "1.38.10",
+  "android": "2.13.6",
+  "androidVersionCode": 60,
   "downloads": {
-    "NUV-Android.apk": "https://github.com/hyeongom/nuv-download/releases/download/v1.38.9-2.13.5/NUV-Android.apk",
-    "NUV-Windows.zip": "https://github.com/hyeongom/nuv-download/releases/download/v1.38.9-2.13.5/NUV-Windows-1.38.9.zip",
+    "NUV-Android.apk": "https://github.com/hyeongom/nuv-download/releases/download/v1.38.10-2.13.6/NUV-Android.apk",
+    "NUV-Windows.zip": "https://github.com/hyeongom/nuv-download/releases/download/v1.38.10-2.13.6/NUV-Windows-1.38.10.zip",
     "NUV-Browser-Extension-0.11.2.zip": "https://github.com/hyeongom/nuv-download/releases/download/browser-extension-v0.11.2/NUV-Browser-Extension-0.11.2.zip"
   },
   "sha256": {
-    "NUV-Android.apk": "6395427552f2f0ad4c3d2c7ade7bfde7c67fdcc92c442d47b8c561572170db39",
-    "NUV-Windows.zip": "6a09cd3d9fb6a247b534b3fc1baca94f1c98a128509ebdd56cadb82fe6fdc1d4",
+    "NUV-Android.apk": "e9310ffe6d7c9b6a9080db46a51361e0773b39b1ef30376ee07a1e300e35a22e",
+    "NUV-Windows.zip": "190e5f364561e2abb7cf8534d3b28d2a258b9121cc2a2ae3eaa6cda561f9d7e6",
     "NUV-Browser-Extension-0.11.2.zip": "474f4ef09fd4ff3568be7eecd52b46a8e654a9f9e42876dfb092e5ed7da7a2b0"
   },
-  "notes": "PC 1.38.9 · 같은 날짜·방향·거래 내용이 같은 엑셀 내역은 금액을 합산한 뒤 +·- 열에 짝지어 입력합니다.",
+  "notes": "PC 1.38.10 · 회원별 요청 로그 확인을 지원합니다.",
   "channel": "stable",
   "browserExtension": "0.11.2",
   "recoveryDownloads": {
     "NUV-Windows.zip": [
-      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.38.9.zip.part1",
-      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.38.9.zip.part2",
-      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.38.9.zip.part3"
+      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.38.10.zip.part1",
+      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.38.10.zip.part2",
+      "https://hyeongom.github.io/nuv-download/recovery/NUV-Windows-1.38.10.zip.part3"
     ],
-    "NUV-Android.apk": "https://hyeongom.github.io/nuv-download/recovery/NUV-Android-2.13.5.apk",
+    "NUV-Android.apk": "https://hyeongom.github.io/nuv-download/recovery/NUV-Android-2.13.6.apk",
     "NUV-Browser-Extension-0.11.2.zip": "https://hyeongom.github.io/nuv-download/recovery/NUV-Browser-Extension-0.11.2.zip"
   },
-  "androidNotes": "Android 2.13.5 · 기존 사진 입력과 중복 거래 확인 기능을 유지합니다.",
-  "pcNotes": "PC 1.38.9 · 엑셀 가져오기에서 같은 날짜·방향·거래 내용이 같은 반복 거래는 금액을 합산합니다. 그 뒤 첫 +와 첫 -를 같은 행에, 두 번째끼리는 다음 행에 배치하고 남은 거래는 아래로 이어집니다. 미리보기에서 합산 결과를 확인할 수 있습니다.",
+  "androidNotes": "Android 2.13.6 · 회원별 요청 로그를 위해 계정·플랜 요청 실패 원인과 클라이언트 버전을 기록합니다.",
+  "pcNotes": "PC 1.38.10 · 회원 상세에서 관리자 로그 확인이 가능하도록 요청 성공·실패 기록과 클라이언트 정보를 보냅니다.",
   "browserExtensionNotes": "확장 0.11.2: YouTube·Netflix·Disney+·치지직의 여러 영상 탭 자동 적용을 서비스별로 켜고 끌 수 있습니다. 켜면 해당 서비스의 모든 영상 탭, 끄면 현재 보는 탭을 우선합니다. Netflix 다음 화 자동 재생을 포함해 PC에서 켜둔 자동 기능만 적용합니다. 기존 YouTube 설정은 유지합니다. 긴 사용법과 권한·설치 설명은 접었다 펼칠 수 있으며 연결 상태와 오류는 바로 표시합니다. PC 앱 업데이트나 추가 권한은 필요하지 않습니다."
 }
